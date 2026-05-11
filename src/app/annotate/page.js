@@ -688,7 +688,7 @@ export default function AnnotatePage() {
                   className="hidden"
                 />
                 <div className="space-y-4">
-                  <div className="text-4xl">🎬</div>
+                  
                   <div>
                     <div className="text-lg font-medium mb-1">
                       {isDragging
@@ -773,7 +773,7 @@ export default function AnnotatePage() {
 
               {annotations.length === 0 ? (
                 <div className="text-center py-8 text-gray-500 dark:text-gray-400">
-                  <div className="text-2xl mb-2">📝</div>
+                 
                   <div>No annotations yet</div>
                   <div className="text-sm mt-1">
                     Create tokens using the panel on the right
@@ -1060,14 +1060,14 @@ export default function AnnotatePage() {
                 }`}
                 disabled={annotations.length === 0}
               >
-                {pendingForce ? "⚠️ Overwrite Save" : "💾 Save Annotations"}
+                {pendingForce ? "! Overwrite Save" : "Save Annotations"}
               </button>
 
               <a
                 href="/view"
                 className="block w-full px-4 py-3 bg-slate-600 hover:bg-slate-700 text-white rounded-lg font-medium transition-colors text-center mt-2"
               >
-                📋 View Annotations
+                View Annotations
               </a>
             </div>
           </aside>
